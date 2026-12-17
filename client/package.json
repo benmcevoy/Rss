@@ -27,7 +27,7 @@
     "babel-plugin-react-compiler": "^1.0.0",
     "oxlint": "^1.89.0",
     "typescript": "~5.9",
-    "vite": "^8.3.5"
+    "vite": "^8.4.4"
   },
   "overrides": {
     "typescript": "$typescript"
